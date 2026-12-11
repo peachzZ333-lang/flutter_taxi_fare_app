@@ -81,6 +81,7 @@ class _TaxiFareUiState extends State<TaxiFareUi> {
 
   void onCalculate() {
     FocusScope.of(context).unfocus();
+    ScaffoldMessenger.of(context).hideCurrentSnackBar();
 
     if (distanceCtrl.text.trim().isEmpty || trafficCtrl.text.trim().isEmpty) {
       showWarning('กรุณากรอกข้อมูลให้ครบถ้วน');
